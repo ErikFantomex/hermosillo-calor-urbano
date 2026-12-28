@@ -1,0 +1,25 @@
+# ¿Se puede enfriar Hermosillo? · Anexo técnico
+
+## Selección y cálculo
+
+Área de 900 km² centrada aproximadamente en 29.08° N, 110.96° O. Escenas L2SP T1, ruta 035 fila 040, días 1–30 de mayo y junio de 2013 a 2026, una escena mensual por mínima nubosidad global. El 28 de mayo de 2022 falló la lectura, se eligió la siguiente, 20 de mayo. La medición describe dos días de la temporada seca por año. No hay ajuste por lluvia, viento, humedad, variación de hora ni diferencias entre sensores.
+
+ST_B10 × 0.00341802 − 124.15 = °C. Reflectancias roja e infrarroja cercana multiplicadas por 0.0000275 y restando 0.2. NDVI = (IRC − rojo) / (IRC + rojo). Se descartan QA_PIXEL bits 0–5 y 7, QA_RADSAT distinto de 0, distancia a nubes fuera de 1–240 km, ST_QA mayor de 5 K, temperatura digital o reflectancias no positivas. No se corrigen artefactos por cambios en emisividad respecto al periodo ASTER. Consultar las [limitaciones de USGS](https://www.usgs.gov/landsat-missions/landsat-collection-2-known-issues). El NDVI incluye hierbas y arbustos. El sensor térmico no resuelve cada copa.
+
+Se calcula la mediana diaria en el sitio y en la franja a 300–900 m del centro de píxel interior más próximo. Se exige al menos 80 % válido en cada zona. De 196 comparaciones se conservan 188. Faltan 2015, 2016, 2020 y 2023 en La Sauceda. Cada año pesa igual y requiere ambas fechas. Cambio = media de brechas posteriores menos media de brechas previas. Los intervalos percentiles al 95 % remuestrean con reemplazo años enteros de cada periodo, 10 000 veces, semilla 12. Son descriptivos, sin corrección por comparaciones múltiples, tendencia previa ni autocorrelación. El tamaño de muestra es pequeño. No interpretar rangos que excluyan cero como prueba de un efecto de la asociación.
+
+La comparación emparejada usa celdas de 300 m con serie completa a menos de 8.5 km del centro de Yáñez y a más de 1.5 km de los siete centros. Se ordenan por la raíz de la media de la suma de diferencias cuadráticas en temperatura y NDVI normalizadas por 1.5 °C y 0.04 en 2013–2016. Separación mínima de 900 m. Se resta la media de las 5, 10 o 20 celdas de referencia a la mediana del cementerio. Los controles no tienen verificación de obra o uso, las celdas usan medias y las geometrías difieren. Los años 2017–2018 sirven para comprobar estabilidad. No es un experimento causal.
+
+## Priorización
+
+Media de píxeles válidos en celdas de 300 m con mínimo 80 % de cobertura. Máscara fija de 2021 con al menos 50 % construido (clase 50, [ESA WorldCover 2021 v200](https://doi.org/10.5281/zenodo.7254221), © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium, CC BY 4.0). Se reproyectaron las teselas N27W111 y N27W114 a fracciones de área. Puede omitir desarrollos nuevos y comunidades dispersas.
+
+Por escena se resta la mediana de celdas construidas válidas. Usamos la mediana de las anomalías y el NDVI mediano de las ocho tomas de 2023–2026, admitiendo al menos siete. Se exige cuartil superior de calor, anomalía positiva en al menos tres cuartas partes de las fechas válidas y NDVI inferior a la mediana urbana. Índice sobre 100 = 60 × rango percentil de calor + 30 × rango percentil de menor NDVI + 10 × proporción de fechas más calientes que la referencia urbana. Son pesos exploratorios. No incluyen vulnerabilidad ni potencial físico de enfriamiento.
+
+La columna prioridad de cuadricula.csv señala los diez primeros candidatos térmicos separados por al menos 1.5 km, antes de filtrar calles. Para visitas usar exclusivamente recorridos.csv con revisar=1. Se revisaron 24 celdas en orden de índice con separación aproximada de 1.5 km. Se requieren dos vías residenciales con nombre a 150 m del centro y se excluyen ventanas de consulta de unos 800 m con etiquetas industriales o militares. Este filtro conservador puede omitir calles sin nombre y zonas mixtas. La primera y segunda vía son referencias cercanas, no necesariamente una intersección. Datos © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright).
+
+RandomForestRegressor de 100 árboles, mínimo 12 observaciones por hoja y semilla 12. Objetivo = anomalía mediana de 2023–2026. Variables = NDVI mediano y fracción construida. Validación en cinco particiones GroupKFold de bloques de 3 km. Comparación con la mediana del entrenamiento. Posible dependencia espacial en fronteras, sin validación prospectiva. El modelo no determina el orden de recorridos.
+
+## Cómo avanzar al impacto
+
+Solicitar capas de plantación por tramo, fechas de alta y reposición, censo de supervivencia, polígonos de copa, riego, pavimentación e intervenciones ajenas. Emparejar tramos antes de la obra. Si hay escalonamiento, comparar cohortes frente a tramos aún no tratados, verificar anticipación, tendencias y fechas placebo. Si plantación y riego coinciden estimar el efecto del conjunto. Contrastar temperatura del aire y radiación a nivel peatonal en estaciones seca y húmeda. No generalizar un predio a toda Hermosillo.

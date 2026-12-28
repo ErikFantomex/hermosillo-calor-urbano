@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+build/
+dist/
+*.egg-info/
+# Local configuration
+.env*
+!.env.example
+*.key
+*.pem
+*.dat
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Raw satellite scenes and intermediate outputs
+/datos/
+/data/raw/
+*.npz
+*.tif
+*.tiff
+*.osm
+*.zip
+*.wav
+*.mp4
+!docs/hermosillo.mp4
+*.aux.xml
+# Container overrides
+compose.override.yaml
+docker-compose.override.yml
+

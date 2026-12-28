@@ -1,0 +1,99 @@
+﻿sitio,anio,brecha,ndvi_relativo
+Yáñez,2013,2.056,0.0095
+Yáñez,2014,1.939,0.0094
+Yáñez,2015,2.282,0.03
+Yáñez,2016,2.652,0.0272
+Yáñez,2017,2.64,0.0268
+Yáñez,2018,2.545,0.0254
+Yáñez,2019,2.35,0.0426
+Yáñez,2020,1.08,0.1062
+Yáñez,2021,3.039,0.0394
+Yáñez,2022,2.16,0.0446
+Yáñez,2023,2.68,0.0504
+Yáñez,2024,2.866,0.042
+Yáñez,2025,2.576,0.0397
+Yáñez,2026,2.063,0.0477
+La Sauceda,2013,-1.134,0.0736
+La Sauceda,2014,-0.663,0.09
+La Sauceda,2015,nan,0.0959
+La Sauceda,2016,nan,0.0909
+La Sauceda,2017,2.77,0.0372
+La Sauceda,2018,0.784,0.0288
+La Sauceda,2019,1.158,0.0377
+La Sauceda,2020,nan,0.0522
+La Sauceda,2021,2.652,0.0161
+La Sauceda,2022,1.376,0.0207
+La Sauceda,2023,nan,0.048
+La Sauceda,2024,0.95,0.022
+La Sauceda,2025,2.235,0.0095
+La Sauceda,2026,2.557,0.0187
+Camellón Botánico,2013,2.012,-0.0241
+Camellón Botánico,2014,2.329,-0.0262
+Camellón Botánico,2015,2.184,-0.03
+Camellón Botánico,2016,3.268,-0.0367
+Camellón Botánico,2017,3.224,-0.0388
+Camellón Botánico,2018,3.555,-0.0364
+Camellón Botánico,2019,3.367,-0.0399
+Camellón Botánico,2020,2.869,-0.0592
+Camellón Botánico,2021,3.016,-0.0368
+Camellón Botánico,2022,3.014,-0.0482
+Camellón Botánico,2023,2.028,-0.0532
+Camellón Botánico,2024,2.465,-0.0452
+Camellón Botánico,2025,2.265,-0.0396
+Camellón Botánico,2026,1.862,-0.0528
+La Verbena,2013,0.164,-0.0171
+La Verbena,2014,0.544,-0.0221
+La Verbena,2015,0.208,-0.0295
+La Verbena,2016,0.301,-0.0153
+La Verbena,2017,0.303,-0.0173
+La Verbena,2018,0.631,-0.0194
+La Verbena,2019,0.322,-0.0209
+La Verbena,2020,0.36,-0.0268
+La Verbena,2021,0.479,-0.0236
+La Verbena,2022,0.653,-0.0201
+La Verbena,2023,0.844,-0.0149
+La Verbena,2024,0.407,-0.0172
+La Verbena,2025,0.627,-0.0174
+La Verbena,2026,0.616,-0.0157
+UNISON · vivero,2013,0.677,0.0619
+UNISON · vivero,2014,0.998,0.063
+UNISON · vivero,2015,1.417,0.0696
+UNISON · vivero,2016,1.134,0.07
+UNISON · vivero,2017,1.078,0.0867
+UNISON · vivero,2018,1.132,0.088
+UNISON · vivero,2019,0.676,0.0869
+UNISON · vivero,2020,0.706,0.1025
+UNISON · vivero,2021,1.462,0.0871
+UNISON · vivero,2022,0.757,0.0876
+UNISON · vivero,2023,1.136,0.0849
+UNISON · vivero,2024,2.012,0.0753
+UNISON · vivero,2025,1.608,0.0797
+UNISON · vivero,2026,2.068,0.0868
+UNISON · riego,2013,-0.427,0.0344
+UNISON · riego,2014,-0.525,0.0462
+UNISON · riego,2015,-0.258,0.0456
+UNISON · riego,2016,-0.161,0.0474
+UNISON · riego,2017,-0.301,0.0532
+UNISON · riego,2018,-0.328,0.0449
+UNISON · riego,2019,-0.883,0.0417
+UNISON · riego,2020,-0.441,0.0546
+UNISON · riego,2021,-0.772,0.0392
+UNISON · riego,2022,-0.796,0.0419
+UNISON · riego,2023,-0.393,0.0422
+UNISON · riego,2024,-0.038,0.0312
+UNISON · riego,2025,0.043,0.0412
+UNISON · riego,2026,-0.278,0.0428
+Cerro Johnson,2013,-0.402,-0.0055
+Cerro Johnson,2014,-0.55,-0.0039
+Cerro Johnson,2015,-0.25,-0.0011
+Cerro Johnson,2016,-0.444,0.0011
+Cerro Johnson,2017,0.068,-0.0014
+Cerro Johnson,2018,0.439,0.0027
+Cerro Johnson,2019,-0.08,0.0267
+Cerro Johnson,2020,0.36,0.0102
+Cerro Johnson,2021,0.675,0.007
+Cerro Johnson,2022,-0.383,0.0146
+Cerro Johnson,2023,0.282,0.0141
+Cerro Johnson,2024,0.404,0.0126
+Cerro Johnson,2025,0.514,0.0113
+Cerro Johnson,2026,0.009,0.0127

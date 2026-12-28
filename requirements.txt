@@ -1,0 +1,7 @@
+numpy==2.3.5
+scipy==1.18.1
+rasterio==1.5.2
+scikit-learn==1.10.0
+requests==2.34.2
+Pillow
+affine==3.0.1

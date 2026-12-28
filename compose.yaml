@@ -1,0 +1,20 @@
+services:
+  web:
+    build:
+      context: .
+      target: web
+    ports:
+      - "127.0.0.1:8080:8080"
+    read_only: true
+    tmpfs:
+      - /tmp
+  analysis:
+    profiles: ["analysis"]
+    build:
+      context: .
+      target: analysis
+    volumes:
+      - ./datos:/study/datos
+      - ./results:/study/results
+      - ./docs:/study/docs
+
