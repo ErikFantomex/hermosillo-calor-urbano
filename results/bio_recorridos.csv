@@ -1,0 +1,5 @@
+﻿site,id,lat,lon,exceso_C,ndvi,tomas_calidas,tomas_validas,dias_inat_180m
+johnson,J1,29.15641,-110.96334,4.38,0.148,8,8,15+
+johnson,J2,29.15424,-110.96211,3.59,0.151,8,8,15+
+johnson,J3,29.15749,-110.95841,2.39,0.16,8,8,0–4
+yanez,Y1,29.10875,-110.95966,1.01,0.133,8,8,0–4

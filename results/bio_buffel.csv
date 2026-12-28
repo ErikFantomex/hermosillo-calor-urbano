@@ -1,0 +1,11 @@
+﻿site,periodo,dias_con_datos,dias_buffel,celdas_con_datos,celdas_buffel,registros,con_celda,dos_dias_mas_activos
+johnson,2013-2017,24,0,5,0,0,0,0
+johnson,2018-2020,112,5,27,1,5,1,2
+johnson,2021-2023,137,10,28,9,14,12,5
+johnson,2024-2024,29,4,21,7,77,20,71
+johnson,2025-2026,41,0,15,0,0,0,0
+yanez,2013-2017,0,0,0,0,0,0,0
+yanez,2018-2020,3,0,3,0,0,0,0
+yanez,2021-2023,19,0,3,0,0,0,0
+yanez,2024-2024,13,0,1,0,0,0,0
+yanez,2025-2026,28,0,5,0,0,0,0

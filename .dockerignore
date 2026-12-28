@@ -8,8 +8,11 @@
 !templates/**
 !data/
 !data/areas.geojson
+!data/sitios_bio.geojson
 !results/
 !results/*.csv
+!results/bio_mapa.json
+!results/bio_cuadricula.geojson
 !results/cuadricula.geojson
 !tests/
 !tests/*.py

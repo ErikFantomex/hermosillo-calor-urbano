@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es-MX">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vida y calor en Hermosillo · Cerro Johnson y Panteón Yáñez</title>
+<style>
+:root{--bg:#f9f6ef;--ink:#103c35;--hot:#ad4023;--accent:#f7b976;--line:#c7c9ba;--sea:#14756b}
+*{box-sizing:border-box}body{margin:auto;max-width:1120px;padding:3vw;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+h1,h2,h3{font:normal clamp(32px,4.2vw,52px)/1.09 Georgia,serif;letter-spacing:-.035em;margin:.45em 0}h1{font-size:clamp(47px,7.5vw,89px);max-width:16ch}h3{font-size:28px}a{color:var(--sea);text-underline-offset:3px}
+p{max-width:76ch}nav,.tabs,.wrap{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}nav{font-size:14px;padding:12px 0;border-top:6px solid var(--ink)}
+.tag,.num{font:bold 13px/1.45 system-ui;letter-spacing:.09em;text-transform:uppercase}.num{color:var(--hot)}header{margin:2vw 0 0;background:var(--ink);color:#fffcf3;padding:clamp(18px,4vw,55px);border-radius:4px}header p{color:#e1e9db;font-size:18px}
+header .tag,header a{color:#ffcf96}header .wrap{justify-content:start;gap:12px 32px;font-size:15px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #ffffff45;gap:15px;margin:24px 0;padding-top:15px}.metrics b{display:block;color:#b4e6cd;font:normal clamp(35px,5vw,57px)/1.1 Georgia}
+section,footer{border-top:1px solid var(--ink);padding:34px 0}section{scroll-margin-top:10px}
+small,footer,figcaption,.sub{font-size:14px;line-height:1.55}button,select,input{padding:9px 14px;background:transparent;border:1px solid #859b8e;border-radius:20px;color:inherit;font:inherit;font-size:15px;max-width:100%}button,select,summary{cursor:pointer}button[aria-pressed=true],button:hover{background:var(--ink);color:white}summary{font-weight:650;padding:12px 0}
+.insight{padding:18px 22px;background:#e6eee5;border-left:4px solid var(--sea);margin:25px 0}.insight b{color:var(--sea)}.heat{color:var(--hot)}
+.scroll{overflow:auto}table{border-collapse:collapse;font-size:15px;width:100%;font-variant-numeric:tabular-nums;text-align:right}td,th{padding:11px 8px;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left}th{font-weight:600}td{white-space:nowrap}tbody tr:hover{background:#eae7db}
+.chart{background:#eeeade;padding:16px;margin-top:24px}.chart svg{display:block;min-width:610px;width:100%;height:auto}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,3vw,35px)}.cols>*{min-width:0}
+figure{margin:0}.maps{display:grid;grid-template-columns:1.32fr 1fr;gap:20px}.maps figure{background:#eeeade;padding:15px}.maps svg{width:100%;display:block;height:340px}.maps figcaption{font-weight:bold}.maps rect{stroke:#eeeade;stroke-width:.026}
+.circ{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:4px}.legend{display:flex;gap:16px;flex-wrap:wrap;margin:16px 0;font-size:14px}
+#inv{max-height:390px}#inv thead{position:sticky;top:0;background:var(--bg)}.count{font:normal 52px/1 Georgia;color:var(--hot)}.pale{background:#f6e2cd;padding:18px;margin:15px 0}
+.bars{display:flex;align-items:center;gap:4px;width:100%;margin:10px 0;height:23px}.bars i{display:block;height:100%;background:var(--hot)}.bars i:nth-child(2){background:#cfb496}.bars i:last-child{background:#84ada4}
+@media(max-width:680px){body{padding:15px;font-size:16px}.maps,.cols{grid-template-columns:1fr}.maps svg{height:290px}.metrics{font-size:12px}.chart{padding:12px}td,th{padding:8px 5px;font-size:13px}.tag{font-size:11px}.metrics{gap:8px}select{font-size:14px}}
+@media print{body{max-width:none;font-size:10pt}section{break-inside:avoid}summary,nav,.tabs{display:none}.chart svg{min-width:0}.scroll{overflow:visible}#inventario{display:none}*{print-color-adjust:exact}}
+</style>
+<nav><b>HORACIO ARAIZA &nbsp; / &nbsp; SONORA</b><a href="index.html">← Estudio térmico</a><a href="https://github.com/ErikFantomex/hermosillo-calor-urbano">Código y datos ↗</a></nav>
+<header><div class=tag>Fase 02 &nbsp; · &nbsp; Naturalista + Landsat &nbsp; · &nbsp; 2013–2026</div>
+<h1>¿Dónde coinciden el verdor, la fauna y las zonas frescas?</h1>
+<p>En Cerro Johnson y el Panteón Yáñez, los registros de ciencia ciudadana permiten ubicar especies y planear recorridos. También revelan cómo unos pocos días de observación pueden cambiar la historia que cuentan los números.</p>
+<div class=metrics><div><b>3,452</b>registros dentro de los sitios</div><div><b>1,959</b>registros para el inventario</div><div><b>363</b>especies distintas entre ambos</div></div>
+<div class=wrap><a href="#riqueza">01 Riqueza</a><a href="#frescas">02 Sectores frescos</a><a href="#polinizadores">03 Polinizadores</a><a href="#buffel">04 Buffel</a><a href="#recorridos">05 Recorridos</a></div></header>
+<div class=insight><b>Qué podemos atribuir a Caminantes del Desierto</b><br>El proyecto de colección <a href="https://www.inaturalist.org/projects/19389">19389</a> reúne automáticamente registros de quienes visitan Cerro Johnson. De los 2,988 registros del polígono, 2,633 coinciden con el proyecto. En Yáñez el vínculo es geográfico. No se verificó quién participó en una jornada del colectivo.</div>
+<div class=scroll><table><thead><tr><th>Universo</th><th>Registros</th><th>Elegibles</th><th>Especies</th><th>Jornadas</th></tr></thead><tbody id="totales"></tbody></table></div>
+<p class=sub>El proyecto está contenido en Johnson. No se suma dos veces. Hay 39 especies en común entre los sitios. Solo se cuentan organismos sin marca de cultivo o cautiverio, con grado de investigación e identificación de especie o inferior. Por eso el inventario no equivale al contador general de Naturalista ni a un censo de los árboles plantados.</p>
+<section id="riqueza"><span class=num>01 / Riqueza de especies</span><h2>¿Hay más biodiversidad?</h2>
+<p><b>Los datos no demuestran un aumento sostenido.</b> Comparamos dos trienios completos. Para que un año con muchas visitas no domine, igualamos el número de jornadas por mes del calendario. Una jornada es una persona que aportó al menos un registro elegible en un día.</p>
+<div class=scroll><table><thead><tr><th>Riqueza esperada</th><th>2020–22</th><th>2023–25</th><th>Jornadas por periodo</th><th>Rango del cambio*</th></tr></thead><tbody id="pares"></tbody></table></div>
+<p class=sub>* El rango central del 95 % de 5,000 submuestras equilibradas muestra cuánto varía la diferencia al elegir otras jornadas registradas. No es un intervalo de confianza del cambio ecológico. Los decimales expresan especies esperadas en la submuestra.</p>
+<div class=cols><div><h3>Cerro Johnson</h3>El descenso aparente se reduce al tener en cuenta que las jornadas pasaron de 196 a 88. El resultado depende del periodo. Al comparar 2013–18 con 2020–26 e igualar 91 jornadas por lado, la riqueza esperada del polígono sube de 124 a 133.4. Dentro del proyecto, con 85 jornadas por lado, pasa de 122 a 120.3.</div>
+<div><h3>Panteón Yáñez</h3>En bruto se registraron 9 especies en el primer trienio y 50 en el segundo. Solo se pueden emparejar seis jornadas por periodo. Al igualar también la intensidad mediante pares especie–jornada, la estimación cambia de 7.4 a 7.9. No hay registros previos a 2019 en la muestra para evaluar el inicio del bosque.</div></div>
+<div class=chart><div class=tabs><label for=metric><b>Serie anual observada</b></label><select id=metric><option value="riqueza">Especies distintas</option><option value="jornadas">Jornadas de observación</option><option value="potenciales_jornadas">Jornadas con polinizadores potenciales</option><option value="buffel_registros">Registros de buffel</option><option value="buffel_jornadas">Jornadas con buffel</option></select></div>
+<div class=scroll><svg id=annual viewBox="0 0 880 276" role="img" aria-label="Serie anual sin estandarizar para ambos sitios"></svg></div><small><b style="color:#166359">■ Cerro Johnson</b> &nbsp; <b class=heat>■ Yáñez</b> &nbsp; · &nbsp; — sin muestra elegible. Corte el 27 de diciembre de 2026.</small></div>
+</section>
+<section id=frescas><span class=num>02 / Coincidencia espacial</span><h2>¿Qué especies se registraron en los sectores más frescos?</h2>
+<p>En cada sitio tomamos el cuarto de celdas con menor temperatura superficial relativa en 28 imágenes de mayo y junio. Cruzamos esas zonas con ubicaciones de precisión declarada de hasta 30 metros, sin importar el mes de observación.</p>
+<div class=cols><div><span class=count>34</span><h3>Especies en Johnson</h3>59 registros en 12 de las 23 celdas frescas. Ocho especies aparecen en dos o más fechas, entre ellas <i>Cylindropuntia thurberi</i>, <i>Bursera laxiflora</i> y <i>Stenocereus thurberi</i>.</div><div><span class=count>7</span><h3>Especies en Yáñez</h3>Ocho registros en dos de las cinco celdas frescas. Solo <i>Parkinsonia praecox</i> se repite en dos fechas. La cuadrícula cubre parte de los andadores y de las áreas contiguas.</div></div>
+<p class=sub>Los 59 registros de Johnson también pertenecen a la colección 19389. Al exigir una precisión de hasta 15 m quedan 30 especies en celdas frescas de Johnson y 6 en Yáñez. <a href="#recorridos">Ver el cuartil fresco en los mapas ↓</a></p>
+<p class=pale><b>Ninguno de los 67 registros de esas celdas ocurrió en mayo o junio.</b> La coincidencia geográfica no demuestra que estas especies prefieran temperaturas bajas, que buscaran refugio en verano o que causen enfriamiento.</p>
+<details><summary>Consultar las especies de las zonas frescas por sitio</summary><div class=scroll><table><thead><tr><th>Especie</th><th>Sitio</th><th>Fechas</th><th>Celdas</th><th>Registros</th></tr></thead><tbody id=cold></tbody></table></div></details>
+</section>
+<section id=polinizadores><span class=num>03 / Fauna</span><h2>¿Regresaron los polinizadores?</h2>
+<p>Hay detecciones recientes en ambos sitios, sin evidencia suficiente de un retorno. Johnson tuvo mariposas registradas en 2025 y 2026 después de dos años sin detecciones elegibles. En Yáñez se documentaron mariposas desde 2022 y el colibrí <i>Cynanthus latirostris</i> en 2025 y 2026.</p>
+<div class=scroll><table><thead><tr><th>Grupo potencial</th><th>Johnson</th><th>Proyecto 19389¹</th><th>Yáñez</th></tr></thead><tbody id=groups></tbody></table></div>
+<small>Registros y especies, en ese orden. ¹ Subconjunto de Johnson. Un cero indica que no hubo observaciones elegibles de ese grupo. En Yáñez, por ejemplo, tres registros de abejas esperan identificación.</small>
+<p>En Johnson, la fracción de jornadas con alguno de estos grupos bajó de 29/196 a 3/88 entre los dos trienios. En Yáñez pasó de 1/6 a 7/44. Cambió quién observaba y qué buscaba. Para probar recuperación se necesitan recorridos repetidos con la misma duración y observación directa de visitas a flores.</p></section>
+<section id=buffel><span class=num>04 / Especie invasora</span><h2>¿Se expandió el zacate buffel?</h2>
+<div class=cols><div><span class=count>71 de 96</span><h3>Dos fechas concentran el 74 % de los registros de Johnson</h3>
+<div class=bars><i style="flex:71"></i><i style="flex:6"></i><i style="flex:19"></i></div>
+<small>71 en dos fechas de julio de 2024 · 6 en el resto de 2024 · 19 en otros años.</small></div>
+<div>La diferencia entre publicaciones y días de observación cambia la lectura. Los 77 registros de 2024 corresponden a cuatro fechas y cinco jornadas persona–día. En todo el periodo hay 96 registros de <i>Cenchrus ciliaris</i> en Johnson, de los que 75 pertenecen a la colección. En Yáñez no hay detecciones elegibles.</div></div>
+<div class=scroll><table><thead><tr><th>Johnson</th><th>Registros</th><th>Fechas con buffel</th><th>Celdas con buffel / observadas</th></tr></thead><tbody id=grass></tbody></table></div>
+<p class=sub>Solo se asignan celdas con precisión de hasta 30 m. En 2024 se pudieron asignar 20 de 77 registros. Las celdas observadas tienen al menos un registro elegible de cualquier especie. No representan parcelas inspeccionadas de forma sistemática.</p>
+<p><b>No se puede medir expansión ni erradicación.</b> Hay un reporte pendiente de identificar en Johnson de octubre de 2026. Para evaluar el control de buffel conviene volver a parcelas fijas, incluyendo las intervenidas, y medir porcentaje de cobertura tras las lluvias.</p></section>
+<section id=recorridos><span class=num>05 / Prioridad para verificación</span><h2>¿Por dónde empezar a recorrer?</h2>
+<p>En Johnson empezaría por <b>J1</b>, el punto con mayor exceso térmico de la selección. En Yáñez, por <b>Y1</b>, en el norte del panteón. Los cuatro centros propuestos estuvieron por encima de la mediana de su propio sitio en las ocho tomas recientes.</p>
+<div class=tabs id=layers><button data-layer="temp" aria-pressed=true>Calor reciente</button><button data-layer="ndvi" aria-pressed=false>Verdor reciente</button><button data-layer="cool" aria-pressed=false>Cuartil fresco histórico</button></div>
+<div class=legend id=legend></div>
+<div class=maps id=maps></div>
+<p class=sub>El norte está arriba. Cada cuadrado mide 120 m por lado. La línea marca el perímetro de trabajo. Ubicaciones aproximadas de celdas, sin puntos de observadores. Los dos mapas tienen escalas distintas.</p>
+<div class=scroll><table><thead><tr><th>Visita</th><th>Exceso local</th><th>NDVI</th><th>Días con datos a 180 m</th><th>Mapa</th></tr></thead><tbody id=visits></tbody></table></div>
+<p class=sub>El exceso es la mediana de las anomalías de superficie de mayo y junio de 2023 a 2026. Los días con datos indican cobertura de Naturalista de 2023 al corte, con ubicaciones de hasta 30 m y registros silvestres de investigación o pendientes de identificación. No se usaron como indicador de degradación.</p>
+<p>La selección combina calor en el cuartil superior del sitio, al menos seis tomas cálidas y NDVI inferior a la mediana local. Quedan 15 celdas candidatas en Johnson y cuatro en Yáñez. Se eligieron hasta tres por sitio, por mayor anomalía, separadas al menos 240 m y con los 16 centros de píxel dentro del límite.</p>
+<div class=insight><b>Qué revisar en campo</b><br>En Johnson, distinguir roca y vegetación desértica sana de suelo alterado antes de proponer acciones. Buscar buffel y regeneración nativa sin intervenir el área protegida. En Yáñez, medir sombra en rutas de paso, estado de árboles, riego y espacio disponible. J3 e Y1 tienen poca cobertura de observaciones cercanas. La falta de reportes no es evidencia de suelo vacío.</div></section>
+<section id=inventario><span class=num>Consulta / 363 especies</span><h2>Inventario de ambos sitios</h2>
+<div class=tabs><input type=search id=search placeholder="Buscar nombre científico" aria-label="Filtrar por nombre científico"><select id=kind aria-label="Filtrar inventario"><option value=all>Todos los sitios</option><option value=johnson>Cerro Johnson</option><option value=proyecto_19389>Proyecto 19389</option><option value=yanez>Panteón Yáñez</option><option value=both>En ambos sitios</option><option value=polinizador_potencial>Polinizadores potenciales</option></select><span id=count></span></div>
+<div class=scroll id=inv><table><thead><tr><th>Especie ↗</th><th>Johnson</th><th>De ellas en 19389</th><th>Yáñez</th></tr></thead><tbody id=species></tbody></table></div>
+<p class=sub>Las cifras indican observaciones elegibles acumuladas, no individuos. Los enlaces abren las fichas taxonómicas en Naturalista.</p></section>
+<footer><b>Horacio Araiza · Investigación independiente · Fase 2</b>
+<p>Datos del 1 de enero de 2013 al 27 de diciembre de 2026. La fase térmica original usó una referencia de reunión en Johnson. Aquí se usa el polígono de la colección en ambos análisis de biodiversidad y temperatura. Los resultados de ambas escalas no son intercambiables.</p>
+<p>Agradecemos a la comunidad de Naturalista que aportó observaciones e identificaciones. Los registros cambian con nuevas identificaciones. No se reproducen fotos, nombres de usuarios ni coordenadas de observaciones.</p>
+<a href="https://www.inaturalist.org/places/153327">Cerro Johnson en Naturalista</a> · <a href="https://www.openstreetmap.org/way/30003128">Yáñez © OpenStreetMap contributors, ODbL</a> · <a href="https://caminantesdeldesierto.org/biodesierto">BioDesierto</a> · <a href="https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature">USGS Landsat</a> · <a href="https://github.com/ErikFantomex/hermosillo-calor-urbano/tree/main/research">Métodos</a> · <a href="https://github.com/ErikFantomex/hermosillo-calor-urbano/tree/main/results">Tablas y GeoJSON</a></footer>
+<script>
+const data=__BIOJSON__;
+</script>
+<script>/*BIOJS*/</script></html>

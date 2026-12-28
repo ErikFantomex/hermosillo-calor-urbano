@@ -6,7 +6,15 @@
 
 Investigación independiente sobre la temperatura de la superficie y el verdor en siete áreas vinculadas a proyectos de Caminantes del Desierto. Combina 28 escenas Landsat, cartografía de suelo construido y validación espacial de un bosque aleatorio.
 
-## Tres resultados
+## Fase 2 · Naturalista y Landsat
+
+**[Explorar la biodiversidad de Cerro Johnson y el Panteón Yáñez](https://erikfantomex.github.io/hermosillo-calor-urbano/naturalista.html)** · [Inventario en CSV](results/bio_inventario.csv) · [Cuadrícula para QGIS](results/bio_cuadricula.geojson) · [Guía de reproducción](research/naturalista.md)
+
+Al filtrar las ubicaciones públicas dentro de los dos polígonos quedaron 3,452 registros. Entre ellos, 1,959 cumplen los criterios del inventario, con 363 especies distintas. Los 2,633 registros de la colección 19389 se identifican por separado dentro de Johnson. Se comparan trienios ajustando el número de jornadas por mes, se describen los polinizadores potenciales y el buffel, y se proponen cuatro verificaciones de campo.
+
+En el cuarto más fresco de las celdas de cada sitio se documentaron 34 especies en Johnson y 7 en Yáñez. Ninguna de esas observaciones ocurrió en mayo o junio, los meses de la serie térmica. Los mapas son una comparación espacial. No prueban refugio térmico, recuperación ni causalidad.
+
+## Fase 1 · Tres resultados
 
 | Pregunta | Evidencia |
 | --- | --- |
@@ -46,6 +54,8 @@ Desde la raíz, con Python 3.12, crea y activa un entorno virtual. Las pruebas d
 ```sh
 python tests/check.py
 python src/informe.py
+python src/bio_informe.py
+python tests/check_bio.py
 ```
 
 Con Docker, la construcción del perfil de análisis ejecuta ambas comprobaciones en Linux.
@@ -80,6 +90,7 @@ Para recrear la animación, configura `FONT_DIR` con la carpeta de fuentes Arial
 - [ESA WorldCover 2021 v200](https://doi.org/10.5281/zenodo.7254221), CC BY 4.0, agregado a fracciones construidas. Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium.
 - [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL. Las calles orientan visitas, sin validar el espacio para plantar.
 - [Caminantes del Desierto](https://caminantesdeldesierto.org/). Las convocatorias y los conteos acumulados tienen alcances distintos. Las referencias de redes son parciales. Este trabajo no implica aval de la organización.
+- [Naturalista / iNaturalist](https://www.inaturalist.org/projects/19389). Gracias a las personas que observaron e identificaron organismos. Se comparten agregados sin nombres, fotos ni puntos individuales. La colección es automática y no implica afiliación de los observadores.
 
 Para trabajo de campo usa [visitas.csv](results/visitas.csv). El mapa puede revisarse en QGIS con [cuadricula.geojson](results/cuadricula.geojson). La columna prioridad es térmica. Para recorridos consulta [recorridos.csv](results/recorridos.csv) con revisar igual a 1.
 

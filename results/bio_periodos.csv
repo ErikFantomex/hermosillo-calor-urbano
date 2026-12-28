@@ -1,0 +1,9 @@
+﻿site,periodo,registros,registros_elegibles,jornadas,personas,meses_del_anio,incidencias,riqueza,potenciales_registros,potenciales_jornadas,potenciales_especies,potenciales_pct_jornadas,buffel_registros,buffel_jornadas,buffel_especies,buffel_pct_jornadas,meses_comunes,jornadas_iguales,riqueza_por_jornadas,incidencias_iguales,riqueza_por_incidencias
+johnson,2013-2018,482,328,91,46,12,309,124,20,14,12,15.38,2,2,1,2.2,12,91,124.0,263,114.63
+johnson,2020-2026,2135,1133,316,104,12,865,272,74,39,19,12.34,91,16,1,5.06,12,91,133.43,263,135.53
+johnson,2020-2022,1179,596,196,66,12,541,231,56,29,19,14.8,13,10,1,5.1,12,83,117.06,166,109.11
+johnson,2023-2025,673,411,88,38,12,214,103,5,3,4,3.41,78,6,1,6.82,12,83,100.28,166,88.82
+yanez,2013-2018,0,0,0,0,0,0,,,,,,,,,,0,0,,0,
+yanez,2020-2026,414,285,65,17,12,138,66,21,13,4,20.0,0,0,0,0.0,0,0,,0,
+yanez,2020-2022,29,15,6,3,6,11,9,1,1,1,16.67,0,0,0,0.0,6,6,9.0,9,7.4
+yanez,2023-2025,304,231,44,10,12,90,50,13,7,3,15.91,0,0,0,0.0,6,6,12.59,9,7.88

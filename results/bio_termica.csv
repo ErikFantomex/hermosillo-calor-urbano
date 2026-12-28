@@ -1,0 +1,13 @@
+﻿site,thermal,accuracy_m,season,cells,cool_cells,q25_C,research_species_obs,precise_obs,matched,visited,matched_species,cool_matched,cool_visited,cool_days,cool_species,repeated_species
+johnson,temp_rel,30,all,91,23,-0.9793,1665,639,634,47,186,59,12,20,34,8
+johnson,temp_rel,15,all,91,23,-0.9793,1665,541,538,41,177,48,9,15,30,7
+johnson,temp_rel,60,all,91,23,-0.9793,1665,778,773,51,209,67,13,23,35,10
+johnson,temp_recent,30,all,91,23,-1.1652,1665,639,634,47,186,57,12,21,32,6
+johnson,temp_rel,30,may_jun,91,23,-0.9793,1665,11,11,5,9,0,0,0,0,0
+johnson,temp_rel,30,interior,91,23,-0.9793,1665,492,490,40,168,45,9,14,30,6
+yanez,temp_rel,30,all,17,5,-0.6443,294,51,46,8,29,8,2,6,7,1
+yanez,temp_rel,15,all,17,5,-0.6443,294,44,40,8,26,7,2,6,6,1
+yanez,temp_rel,60,all,17,5,-0.6443,294,53,48,8,29,8,2,6,7,1
+yanez,temp_recent,30,all,17,5,-0.6255,294,51,46,8,29,8,2,6,7,1
+yanez,temp_rel,30,may_jun,17,5,-0.6443,294,2,2,1,2,0,0,0,0,0
+yanez,temp_rel,30,interior,17,5,-0.6443,294,40,37,7,25,6,2,4,5,1
