@@ -33,6 +33,7 @@ Thumbs.db
 *.wav
 *.mp4
 !docs/hermosillo.mp4
+!docs/fase2.mp4
 *.aux.xml
 # Container overrides
 compose.override.yaml
