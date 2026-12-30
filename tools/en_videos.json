@@ -1,0 +1,106 @@
+{
+  "sombrita": {
+    "titulo": "Can planting trees cool Hermosillo?",
+    "ensena": "Panteón Yáñez looks a little greener, but its surface is still 2.35 °C warmer than its surroundings. The satellite can’t tell us how much shade helps you on the sidewalk.",
+    "texto": "Can planting trees cool Hermosillo?\n\nWe looked at 28 satellite images from 2013 to 2026. Panteón Yáñez cemetery got a little greener relative to its surroundings. The temperature gap stayed the same. On average, its surface was 2.35 °C warmer than the surrounding area both before and after 2019.\n\nDoes that mean planting trees doesn’t work? We can’t draw that conclusion. The satellite measures the temperature of roofs, streets and soil. It can’t feel the relief of stepping into the shade.\n\nWhich tree gets you through the day?\n\nExplore the full study and map at https://horaciodot.dev/calor-y-biodiversidad-en-hermosillo/#en",
+    "breve": "Panteón Yáñez got greener relative to its surroundings, but the temperature gap stayed the same. What does that tell us about planting trees? See the story in under a minute.",
+    "comentario": "We used 28 Landsat images, one each May and June for 14 years. Average surface temperatures at the cemetery and in the surrounding area rose by the same amount, leaving the gap unchanged. Air temperature and how you feel under a tree are different questions. Find the methods and data at https://horaciodot.dev/calor-y-biodiversidad-en-hermosillo/#en\n\nThis independent study has no political affiliation or organizational endorsement.",
+    "alt": "Twelve Hermosillo neighbors squeeze into the tiny patch of shade under a newly planted tree. A lizard in a cap has already claimed the middle."
+  },
+  "primos": {
+    "titulo": "Where did all these cousins come from?",
+    "ensena": "The number of species recorded at Panteón Yáñez rose from 9 to 50. People also visited much more often. The more you look, the more you find.",
+    "texto": "Where did all these cousins come from?\n\nYou visit your girlfriend’s family six Sundays and meet nine cousins. After 44 visits, you’ve met 50. Did the family grow, or did you just show up more often?\n\nAt Panteón Yáñez, the species count went from 9 to 50 while observation days rose from 6 to 44. At equal effort, the estimated difference shrinks to about four species.\n\nIt’s wonderful to see hummingbirds and butterflies. But one hummingbird doesn’t make a summer.\n\nWho else lives on your block?\n\nBrowse the maps and species list at https://horaciodot.dev/calor-y-biodiversidad-en-hermosillo/#en",
+    "breve": "Six Sundays, nine cousins. After 44 visits, you’ve met 50. Did the family grow? See what happened at Panteón Yáñez.",
+    "comentario": "Observers documented 9 species on 6 days in 2020–2022 and 50 species on 44 days in 2023–2025. At equal effort, the comparison is 9 versus an expected 12.6. The sample is small. Thanks to everyone who takes photos and shares them on Naturalista (iNaturalist Mexico).",
+    "alt": "A crowd of cousins, aunts and uncles pours out of a house and jams the doorway. The boyfriend holds a box of coyotas, traditional Sonoran pastries, unsure whom to greet first."
+  },
+  "carro": {
+    "titulo": "There was a spot right by the door",
+    "ensena": "Shade moves. Even a shaded parked car can get dangerously hot inside. Everyone gets out.",
+    "texto": "In Hermosillo, we don’t look for parking. We look for shade.\n\nEleven empty spots by the door, and you park all the way across the lot because there’s a little tree over there. Half the car is in the shade. We’ll take it!\n\nOne catch. Shade moves, and the inside of a car can get 15 to 30 °C hotter than the air outside. Even in the shade, everyone gets out. Even for a minute.\n\nHow far have you parked for a patch of shade?",
+    "breve": "In Hermosillo, we don’t look for parking. We look for shade.",
+    "comentario": "Sonora’s health department warns that the inside of a parked car can get 15 to 30 °C hotter than the air outside, even in the shade or with the windows cracked. Never leave children, older adults or pets inside. In an emergency in Mexico, call 911.",
+    "alt": "A parking lot seen from above. Sunny spaces sit empty by the door while nine cars crowd under the only tree at the far end."
+  },
+  "chat": {
+    "titulo": "You’ve been added to “Neighbors”",
+    "ensena": "Observers have documented 363 species, including plants, at just two sites in Hermosillo. One is an invasive grass that fuels desert fires.",
+    "texto": "You’ve been added to “Neighbors.” The group has 363 members.\n\nThe dove starts sending blessings at six in the morning. The roadrunner texts “On my way” and is already at your door. And someone’s here who never got an invitation…\n\nThese are the species recorded at just two Hermosillo sites, plants included. The uninvited guest is buffelgrass, an invasive grass that fuels desert fires.\n\nWho else lives on your block?",
+    "breve": "You’ve been added to “Neighbors.” The group has 363 members, and nobody invited one of them.",
+    "comentario": "The 363 species come from 1,959 Naturalista (iNaturalist Mexico) observations at Cerro Johnson and Panteón Yáñez. The count covers those two sites only. Spotted a neighbor we missed? Take a photo early in the day, keep your distance and leave it undisturbed.",
+    "alt": "Grandma holds her phone at arm’s length, glasses perched on the tip of her nose. She’s joined a neighborhood chat with 363 members, all desert plants and animals."
+  },
+  "fila": {
+    "titulo": "Is this the line?",
+    "ensena": "Shade blocks direct sunlight and reduces the heat radiating from the ground. You can feel cooler even when the air temperature barely changes.",
+    "texto": "“Is this the line?”\n“No, it’s the shadow of that pole.”\n\nThe sun moves, the line moves. The air might feel cooler, but the real relief comes from blocking the sun and some of the heat radiating from the pavement.\n\nThat’s what we call teamwork.\n\nWhich pole has saved you from the sun?",
+    "breve": "“Is this the line?” “No, it’s the shadow of that pole.”",
+    "comentario": "Researchers in Tempe, Arizona, in the same desert, measured what changes under trees. Blocking direct sunlight accounted for about three quarters of the drop in radiant heat, with cooler ground accounting for the rest (Middel and Krayenhoff, 2019). Did you spot who was first in line from the opening frame?",
+    "alt": "Eight very serious neighbors stand single file, fitting precisely into the narrow shadow of a streetlight. A lizard in a cap heads the line."
+  },
+  "termometro": {
+    "titulo": "Who does push-ups in this heat?",
+    "ensena": "As its body warms, a sand lizard lifts itself off the ground. Around the study sites, surface temperatures already averaged 50 °C at 10:52 a.m.",
+    "texto": "Who does push-ups in this heat?\n\nA lizard, of course. But watch what a sand lizard does as it warms up. First its belly rests on the ground, then it lifts its chest, then its whole body rises so air can pass underneath.\n\nYou’ve got a heat pose too. Remember stepping barefoot onto a hot patio? Grab your sandals. At 10:52 a.m. in May and June, surface temperatures around our study sites averaged 50 °C. That’s the ground temperature. The air is a different story.\n\nWhat’s your heat pose?",
+    "breve": "Who does push-ups in this heat? And what’s your heat pose?",
+    "comentario": "Lizards do push-ups to warn off intruders. To cope with heat, they lift themselves up and stay there. Muth (1977) measured three postures and body temperatures in the field. The 50 °C surface average comes from 28 Landsat images around seven sites in Hermosillo.",
+    "alt": "A lizard in a cap rises and falls on the hot sidewalk as if doing push-ups. Beside it, a cartoon thermometer looks overheated."
+  },
+  "hora": {
+    "titulo": "The ground is 50 °C. What time is it?",
+    "ensena": "By 10:52 a.m. in May and June, surface temperatures averaged 50 °C. Air temperatures are a separate measurement.",
+    "texto": "The ground is 50 °C. What time is it?\n\nThree in the afternoon? One? Try 10:52 in the morning.\n\nThat’s the May and June average for roofs, streets and soil around seven sites in Hermosillo. The air is a different story.\n\nWhere are you at 10:52 a.m.?",
+    "breve": "The ground is 50 °C. What time is it? Hint — it’s earlier than 3 p.m.",
+    "comentario": "Why 10:52 a.m.? That’s roughly when Landsat passes over Hermosillo. We can’t tell when the day is hottest from these images because there’s no 3 p.m. picture. If you’re going for a walk, head out before 9 a.m. with water and a hat.",
+    "alt": "A sidewalk game show. The shadow of a lizard in a cap acts as the hand of a clock painted on the ground. A thermometer lying beside it reads 50 °C."
+  },
+  "turno": {
+    "titulo": "The sun works nine to five",
+    "ensena": "From 9 a.m. to 5 p.m., limit time in direct sun. Drink water before you feel thirsty, wear a hat and light-colored clothes, and take breaks in the shade.",
+    "texto": "The sun works nine to five. Employee of the month, every month.\n\nTake a different shift when you can. Drink water before you feel thirsty, wear a hat and light-colored clothes, and take breaks in the shade.\n\nWhat time do you head out?\n\nIf someone becomes confused, faints or has very hot skin, call 911 in Mexico.",
+    "breve": "The sun works nine to five. Dodge that shift if you can. Take water, wear a hat and stick to the shade.",
+    "comentario": "Sonora’s health department recommends avoiding prolonged sun exposure between 9 a.m. and 5 p.m. and drinking water before you feel thirsty. If you work outdoors, take frequent breaks in the shade.",
+    "alt": "The sun wears sunglasses and a tie and clocks in at nine sharp. Behind it, every picture on the Employee of the Month wall is a portrait of the sun."
+  },
+  "metiche": {
+    "titulo": "Our nosiest neighbor lives 705 km away",
+    "ensena": "Landsat measures the temperature of roofs, streets and soil. To see who gets shade under a tree, we need to walk the neighborhood.",
+    "texto": "Our nosiest neighbor lives 705 km away. About as far as Tijuana, but straight up.\n\nIt’s a satellite. It sees roofs, roads and bare ground. Your whole block can fit in one thermal pixel. What it can’t see is who’s standing under the tree.\n\nThat’s why we check for shade on foot. Out of 20 steps on your block, how many fall in the shade? Count them before 9 a.m. and bring water and a hat.\n\nSee the map at https://horaciodot.dev/calor-y-biodiversidad-en-hermosillo/#en",
+    "breve": "Our nosiest neighbor lives 705 km away… and still missed the cookout.",
+    "comentario": "Landsat 8 and 9 orbit 705 km above Earth. Each native thermal pixel covers about 100 m on each side, roughly the length of a soccer field. Tijuana is about 695 km from Hermosillo in a straight line.",
+    "alt": "A satellite in hair rollers peeks over the edge of Earth, coffee cup in hand. Below, Grandma waters the sidewalk and waves without looking up."
+  },
+  "sombrota": {
+    "titulo": "Who casts that giant shadow?",
+    "ensena": "Young saguaros grow in the shade of a nurse tree. The first arm can take 60 to 75 years to appear.",
+    "texto": "Who casts that giant shadow? A saguaro, a giant of the desert.\n\nIt started out small enough to fit in your hand, sheltered by a tree. We call that tree a nurse tree. A saguaro can take 60 to 75 years to grow its first arm, long enough for a little girl to grow up and become a grandma.\n\nNobody grows on sunshine alone.\n\nWho gave you shade?",
+    "breve": "Nobody grows on sunshine alone. Who gave you shade?",
+    "comentario": "The age estimates come from Saguaro National Park in Arizona. In drier areas, the first arm can take up to 100 years to appear. Young saguaros grow under ironwood, palo verde or mesquite trees. Leave wild saguaros where they grow.",
+    "alt": "A huge shadow with raised arms stretches across the orange ground. A little girl at its edge looks up to see who casts it."
+  },
+  "tecolote": {
+    "titulo": "Who left this at the front door?",
+    "ensena": "Burrowing owls use dung as bait. In one experiment, owls with dung at the entrance to their burrows ate ten times as many dung beetles.",
+    "texto": "Who left this at the front door?\n\nWas it the neighbor who sweeps at five in the morning? The one who talks to her plants? It was the burrowing owl. Those droppings are bait. With dung by the door, the beetles deliver themselves.\n\nBurrowing owls live in Hermosillo too. If you see one, watch from a distance and keep its location private.\n\nWhich of the three neighbors are you?",
+    "breve": "Who left this at the front door? Nobody saw a thing.",
+    "comentario": "In a Florida experiment, burrowing owls with dung at the entrance to their burrows ate ten times as many dung beetles (Levey et al., Nature, 2004).",
+    "alt": "Neighbors pinch their noses as they gather around a suspicious little pile at the entrance to a burrow. Grandma shields herself with her umbrella."
+  },
+  "dosdias": {
+    "titulo": "71 records in two days. What happened?",
+    "ensena": "A burst of observations on two dates tells us about recording activity. It can’t tell us how fast the buffelgrass grew.",
+    "texto": "71 records in two days. What happened?\n\nOf 96 buffelgrass records at Cerro Johnson, 71 came from just two dates in July 2024. That spike shows how quickly people logged their observations. It doesn’t measure how quickly the grass grew.\n\nBuffelgrass still poses a threat. It burns and grows back, while saguaros struggle to survive the fire.\n\nWhere have you seen it?",
+    "breve": "71 records in two days. What happened at Cerro Johnson?",
+    "comentario": "A record means someone saw the grass and logged it. It tells us little about how much is there. Mexico listed buffelgrass as an invasive alien species in 2016. It can sprout again after a fire.",
+    "alt": "Two dates burst out of a July 2024 calendar, sending notebooks, pencils and phones flying toward the camera."
+  },
+  "calles": {
+    "titulo": "Is your street on the map?",
+    "ensena": "Of 1,499 urban cells, 180 combine persistent heat with sparse vegetation. The eight routes offer starting points for fieldwork. They aren’t a ranking of the hottest streets.",
+    "texto": "Is your street on the map?\n\nCircuito del Roble, Mano Morúa, Camelia, Ventolera, Real del Arco, Campanella, Sendero del Sol and Lauro Gálvez. These eight areas give us somewhere to start walking. Plenty of other places may be hotter.\n\nOf 1,499 urban cells, 180 have stubborn heat and little greenery. That’s nearly one in eight. We still need to see where shade is most needed on foot.\n\nOut of 20 steps on your block, how many are in the shade? Count them before 9 a.m. with water and a hat.\n\nExplore the map at https://horaciodot.dev/calor-y-biodiversidad-en-hermosillo/#en",
+    "breve": "Is your street on the map? Here are eight places in Hermosillo to start checking for shade.",
+    "comentario": "Street names point to areas rather than exact intersections. Each cell measures 300 m on each side. For a quick shade estimate on your block, multiply the number of shaded steps out of 20 by five to get a percentage. Children should walk with an adult and stay on the sidewalk.",
+    "alt": "Eight pins mark a colorful grid map of Hermosillo. A lizard in a cap examines the map through a magnifying glass."
+  }
+}

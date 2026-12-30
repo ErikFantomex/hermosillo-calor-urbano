@@ -1,5 +1,7 @@
 # ¿Se puede enfriar Hermosillo?
 
+[English version](README.en.md)
+
 **Sonora, México · 2013–2026 · Horacio Araiza**
 
 [Explorar el informe y el mapa](https://erikfantomex.github.io/hermosillo-calor-urbano/) · [Ver el video en español](https://erikfantomex.github.io/hermosillo-calor-urbano/hermosillo.mp4) · [Metodología](research/metodo.md) · [Portafolio](https://horaciodot.dev/)

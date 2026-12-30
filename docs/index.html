@@ -303,7 +303,11 @@ tbody tr:hover{background:#f4f8f6}
   td,th{font-size:9pt;padding:5px}
   #places{grid-template-columns:1fr 1fr}
 }
+@media(min-width:741px) and (max-width:1050px){header .bar,header nav,.actions{gap:12px}.actions a{font-size:0;gap:0;min-height:36px;min-width:34px;justify-content:center}.actions button{padding:7px 9px}}
+@media(max-width:740px){header nav{gap:clamp(8px,3vw,20px)}header nav a{font-size:clamp(12px,3.5vw,14px)}}
+@media(max-width:390px){.actions button svg{display:none}.actions{gap:3px}}
 </style>
+<!-- locale-start --><link rel="alternate" hreflang="es" href="https://erikfantomex.github.io/hermosillo-calor-urbano/"><link rel="alternate" hreflang="en" href="https://erikfantomex.github.io/hermosillo-calor-urbano/en/"><!-- locale-end -->
 </head>
 <body id="inicio">
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -332,6 +336,7 @@ tbody tr:hover{background:#f4f8f6}
     <nav aria-label="Tableros">
       <a href="index.html" aria-current="page">Calor urbano</a>
       <a href="naturalista.html" >Biodiversidad</a>
+      <a href="en/index.html" lang="en" hreflang="en" title="View in English">English</a>
     </nav>
     <div class="actions">
       <a href="#metodo" title="Metodología"><svg class="icon"><use href="#book"/></svg>Metodología</a>
@@ -754,5 +759,6 @@ $('field').onchange = chart
 chart()
 
 </script>
+<!-- locale-start --><script>if(window.parent!==window)window.parent.postMessage('hmo/calor','https://horaciodot.dev')</script><!-- locale-end -->
 </body>
 </html>

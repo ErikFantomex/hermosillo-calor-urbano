@@ -1,0 +1,145 @@
+{
+  "vecina": {
+    "titulo": "Our nosiest neighbor lives 705 km away",
+    "ensena": "What a satellite can measure, what it misses and what we learned from 28 images.",
+    "texto": "Our nosiest neighbor lives 705 km above us. She peeks over the fence every eight days.\n\nShe measures the temperature of your roof. The air is another story. Your whole block fits in one square about the size of a soccer field. And your backyard cookout? She missed it.\n\nGrandma knows something our neighbor doesn’t. Which side of your street has the shadiest sidewalk?\n\nExplore the map at https://horaciodot.dev/calor-y-biodiversidad-en-hermosillo/#en",
+    "breve": "Grandma knows something the satellite can’t see.",
+    "alt": [
+      "Cover. A satellite in hair rollers peeks over the edge of the sky with a cup of coffee. Below, Grandma waters the sidewalk. “Our nosiest neighbor lives 705 km away.”",
+      "“She checks in every eight days.” Landsat 8 and 9 take turns passing overhead at about 10:52 a.m.",
+      "The satellite measures rooftop temperatures. Air temperature is a separate measurement. Surface temperatures averaged 50 °C in May and June around seven sites.",
+      "“Each square is about the size of a soccer field.” A small tree can disappear in a square roughly 100 m on each side.",
+      "“She missed the cookout.” The satellite sees leaves. Underneath, a whole party is enjoying the shade.",
+      "“We put 28 of her pictures together.” Of 1,499 grid cells, 180 had persistent heat and little greenery. That’s nearly one in eight.",
+      "“Grandma knows what she can’t see.” How many of your next 20 steps will be in the shade? The slide links to horaciodot.dev/calor."
+    ]
+  },
+  "clasificados": {
+    "titulo": "Desert classifieds",
+    "ensena": "Meet six desert neighbors through the ads they might place in the local paper.",
+    "texto": "Desert classifieds. Deal directly with 363 neighbors.\n\nFor rent, one cozy hole in a saguaro. Young cactus seeks shade. Deliveries at up to 32 km/h. Landlords, beware of buffelgrass!\n\nWhat ad would your neighbor place?\n\nExplore the records at https://horaciodot.dev/calor-y-biodiversidad-en-hermosillo/#en",
+    "breve": "For rent, one cozy hole in a saguaro. Deal directly with 363 neighbors.",
+    "alt": [
+      "Cover. A lizard naps in the shade of a folded newspaper filled with small ads. “Desert classifieds.”",
+      "“Saguaro cavity for rent.” The Gila woodpecker digs the hole and waits months for it to dry. Other birds move in later.",
+      "“Young saguaro seeks shade.” A small cactus grows under the shelter of a nurse tree.",
+      "“Deliveries at up to 32 km/h.” The greater roadrunner leaves X-shaped tracks.",
+      "“Sweet pitaya. Open at night.” Bats visit the cactus.",
+      "“Wanted. Dung for my doorstep.” The burrowing owl uses it as bait. In a Florida experiment, owls using dung ate ten times as many beetles.",
+      "“Don’t rent to buffelgrass!” This invasive grass fuels fires in a desert poorly adapted to burning.",
+      "“What ad would your neighbor place?” People recorded 363 species, including plants, at two sites in Hermosillo. The slide links to horaciodot.dev/calor."
+    ]
+  },
+  "aire": {
+    "titulo": "Why is she smiling?",
+    "ensena": "Shade feels good because it blocks direct sunlight and reduces the heat you feel from the ground.",
+    "texto": "Same street. Same time. Why is she smiling?\n\nShe stepped out of the sun. Even if the air stays just as warm, she feels less heat from the ground, too.\n\nThe map shows the ground. You know the shade. Where’s the best shady spot in your neighborhood?",
+    "breve": "Same street. Same time. Why is she smiling?",
+    "alt": [
+      "Cover. Two neighbors stand three steps apart. One fans herself in the sun while the other smiles under a tree. “Same street. Same time. Why is she smiling?”",
+      "“Is there cool air hiding in there?” A lizard in a cap opens the shade like a refrigerator door.",
+      "“The air didn’t cool down. You stepped out of the sun.” Arrows from the sun bounce off the tree canopy.",
+      "“First, sunlight hits you directly.” Arrows point down at the neighbor.",
+      "“Second, the ground radiates heat.” Arrows rise from the pavement and the wall.",
+      "“Shade helps with both.” An orange has four segments, three for the sun and one for the ground. Measurements from Tempe, Arizona.",
+      "“The map shows the ground. You know the shade.” Where’s the best shade in your neighborhood? The slide links to horaciodot.dev/calor."
+    ]
+  },
+  "esquinas": {
+    "titulo": "Is your street on the map?",
+    "ensena": "Eight places to start measuring shade on foot, with street names to help you find them.",
+    "texto": "Is your street on the map?\n\nWe started with 1,499 grid cells and picked eight areas to explore on foot. Calling them the hottest streets would be premature. We still need to check the shade, sidewalks and access to water.\n\nHow many of your next 20 steps on your block are in the shade? Count them before 9 a.m. Bring water and a hat.\n\nOpen the map at https://horaciodot.dev/calor-y-biodiversidad-en-hermosillo/#en",
+    "breve": "Is your street on the map? Here are eight places in Hermosillo to start looking for shade.",
+    "alt": [
+      "Cover. A map of Hermosillo with eight pins and a lizard with a magnifying glass. “Is your street on the map?”",
+      "“From 1,499 cells to eight areas.” We found 180 cells with persistent heat and little greenery, reviewed 24 on the map and selected eight on residential streets.",
+      "Area 1 covers Circuito del Roble and Del Bosque. Area 2 covers Av. Mano Morúa and Roberto Mejía Serna.",
+      "Area 3 covers Av. Camelia, Cedros and Av. Libertad. Area 4 covers Av. Ventolera and Av. Vergel.",
+      "Area 5 covers Real del Arco and Acueducto. Area 6 covers Av. Campanella and Prol. Aspromonte.",
+      "Area 7 covers Sendero del Sol and Blvd. Solana. Area 8 covers Lauro Gálvez, Benito Juárez and Av. Veintiséis.",
+      "“These aren’t necessarily the hottest streets.” The eight areas give us a starting point for checking shade, sidewalks and water access on foot.",
+      "“How many of your next 20 steps are in the shade?” Before 9 a.m., with water and a hat. The slide links to horaciodot.dev/calor."
+    ]
+  },
+  "loteria": {
+    "titulo": "Heat wave lotería",
+    "ensena": "A Mexican bingo game for the family group chat, with three hidden facts.",
+    "texto": "Play heat wave lotería! Mark every card that reminds you of something you’ve lived through.\n\nThe Steering Wheel, the Pole, the Flip-Flop, the Shaved Ice, the Bus… How many squares can you fill?",
+    "breve": "Heat wave lotería! Mark what’s happened to you. How many squares can you fill?",
+    "alt": [
+      "The sun wears sunglasses, calls out the cards and cheats. “How many squares can you fill?”",
+      "A nine-square game board shows the Steering Wheel, the Pole, the Little Tree, the Flip-Flop, the Parasol, the Shaved Ice, the Cardboard, the Bus and the Sand Lizard.",
+      "The Pole card. “Skinny, but always there for you.” The pole blocks the sun even when the air stays warm.",
+      "The Steering Wheel card. “The one you grip with two fingers.” Even in the shade, a car’s interior can be 15 to 30 °C hotter than outside. Never leave anyone inside. Source shown on the card is Salud Sonora, 2026.",
+      "The Flip-Flop card. “Your sidewalk lifesaver.” Surface temperatures averaged 50 °C at 10:52 a.m. in May and June.",
+      "“The short route or the shady one?” Blank space for a poll.",
+      "“Before 9 a.m., with water and a hat.” Grandma waves from the door. “Stick to the shade.” The card links to horaciodot.dev/calor."
+    ]
+  },
+  "vecino": {
+    "titulo": "Shadow of the day",
+    "ensena": "A clue today, an answer tomorrow. Meet three desert animals while keeping their homes private.",
+    "texto": "Whose shadow is this? Take a guess today, then come back tomorrow for the answer.\n\nHere’s a hint. It leaves poop on its doorstep.",
+    "breve": "Whose shadow is this? I’ll tell you tomorrow.",
+    "alt": [
+      "A short shadow with very long legs falls across the sidewalk. “Whose shadow is this?” The animal leaves poop on its doorstep.",
+      "A neighborhood ID card for the burrowing owl. It fishes for beetles and keeps its address a secret.",
+      "X-shaped tracks cross the screen. “Who came this way?” You can’t tell whether the animal was coming or going.",
+      "A neighborhood ID card for the greater roadrunner. This runner has two toes pointing forward and two pointing back.",
+      "Two huge ears poke out of a bush. “Whose ears are these?” The animal escapes by running in a zigzag.",
+      "A neighborhood ID card for the antelope jackrabbit. This sprinter has ears 16 cm long.",
+      "“How many species have people recorded?” A cap hides the number. The upside-down answer is 363 species, including plants, across a hill and a cemetery.",
+      "“Take photos from a distance. Keep home addresses secret.” The lizard takes the last ID card. The slide links to horaciodot.dev/calor."
+    ]
+  },
+  "frases": {
+    "titulo": "For the family group chat",
+    "ensena": "Six pictures that speak for themselves.",
+    "texto": "In Hermosillo, nobody looks for parking. We look for shade.",
+    "breve": "In Hermosillo, nobody looks for parking. We look for shade.",
+    "alt": [
+      "“In Hermosillo, nobody looks for parking. We look for shade.” A small car sits under the only tree in a mostly empty parking lot.",
+      "“A line? We call it teamwork.” Neighbors line up in the narrow shadow of a pole.",
+      "“Half the car in the shade? We win!” A family celebrates finding shade for the trunk.",
+      "“50 °C on the ground. 10:52 a.m.” Average surface temperature in May and June around seven sites.",
+      "“The sun works nine to five. Stay out of its way.” The sun wears sunglasses and a tie.",
+      "“How many of your next 20 steps are in the shade?” Sneakers on a numbered sidewalk. Before 9 a.m., with water and a hat."
+    ]
+  },
+  "stickers": {
+    "titulo": "WhatsApp stickers",
+    "ensena": "Reply in the group chat without typing a word.",
+    "texto": "Use our “Stick to the shade” stickers to reply in the group chat without typing a word.",
+    "breve": "“Stick to the shade” stickers for the group chat.",
+    "alt": [
+      "Grandma with a parasol. “Stick to the shade.”",
+      "A happy lizard in a cap. “Shade!”",
+      "A lizard raises an eyebrow. “There’s just one thing…”",
+      "A roadrunner at full speed. “Almost there!”",
+      "A dove with flowers. “Good morning!”",
+      "A sweltering thermometer. “Phew!”",
+      "Grandma with water. “Had any water yet?”",
+      "Feet hopping up and down. “The ground’s too hot!”",
+      "The sun asleep. “It’s still early.”",
+      "A lizard in sunglasses. “I vote yes.”"
+    ]
+  },
+  "cartel": {
+    "titulo": "Poster with QR code",
+    "ensena": "For a shop, school or bus stop. Ask the person in charge before putting it up.",
+    "texto": "Print on US Letter paper and put it up in a shady spot. Ask permission first.",
+    "breve": "A printable poster for a shady spot.",
+    "alt": [
+      "A huge “Stick to the shade” sign shades an entire city block. The poster includes a QR code for horaciodot.dev/calor."
+    ]
+  },
+  "volante": {
+    "titulo": "Half-page flyer",
+    "ensena": "Hand it out or leave a stack on the counter.",
+    "texto": "Print on US Letter paper and cut the sheet in half to make two flyers.",
+    "breve": "A flyer to print and share.",
+    "alt": [
+      "Two identical flyers on one sheet. A “Stick to the shade” sign shades the whole block. Each flyer includes a QR code for horaciodot.dev/calor."
+    ]
+  }
+}
