@@ -6,6 +6,12 @@
 
 Investigación independiente sobre la temperatura de la superficie y el verdor en siete áreas vinculadas a proyectos de Caminantes del Desierto. Combina 28 escenas Landsat, cartografía de suelo construido y validación espacial de un bosque aleatorio.
 
+## Edición pública · Vete por la sombrita
+
+[Tableros en horaciodot.dev](https://horaciodot.dev/calor-y-biodiversidad-en-hermosillo/) · [Galería con once reels y dos películas](https://erikfantomex.github.io/hermosillo-calor-urbano/difusion/index.html)
+
+La carpeta **docs/** contiene la edición terminada de los tableros y la galería. Las instrucciones de regeneración de HTML y video que aparecen más abajo corresponden a la edición de análisis anterior. Ejecuta esas herramientas en una copia para conservar la edición publicada.
+
 ## Fase 2 · Naturalista y Landsat
 
 **[Explorar la biodiversidad de Cerro Johnson y el Panteón Yáñez](https://erikfantomex.github.io/hermosillo-calor-urbano/naturalista.html)** · [Inventario en CSV](results/bio_inventario.csv) · [Cuadrícula para QGIS](results/bio_cuadricula.geojson) · [Guía de reproducción](research/naturalista.md)
