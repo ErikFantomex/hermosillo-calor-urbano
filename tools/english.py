@@ -8,6 +8,20 @@ DOCS=ROOT/'docs'
 BASE='https://erikfantomex.github.io/hermosillo-calor-urbano/'
 REPO='https://github.com/ErikFantomex/hermosillo-calor-urbano'
 PAGES=('index.html','naturalista.html','difusion/index.html')
+# The portfolio shell supplies the links between views. Standalone pages
+# (including shared GitHub Pages links) still need their own navigation.
+EMBED = """<!-- locale-start --><script>
+if (window.parent !== window && (document.referrer.startsWith('https://horaciodot.dev/') ||
+    location.ancestorOrigins?.[0] === 'https://horaciodot.dev')) {
+  document.documentElement.classList.add('portfolio-embed');
+}
+</script>
+<style>
+.portfolio-embed header nav{display:none}
+.portfolio-embed header .bar{height:auto;padding-block:10px}
+.portfolio-embed header .marco{padding-top:clamp(24px,4vw,50px)}
+</style><!-- locale-end -->
+"""
 # WordPress only needs the active view, never a visitor ID, position or search.
 def strip_extras(html):
     return re.sub(r'<!-- locale-start -->.*?<!-- locale-end -->\n?', '',html,flags=re.S)
@@ -32,7 +46,7 @@ def build():
             path='' if name=='index.html' else name
             meta=f'<!-- locale-start --><link rel="alternate" hreflang="es" href="{BASE}{path}"><link rel="alternate" hreflang="en" href="{BASE}en/{path}"><!-- locale-end -->\n'
             sync="""<!-- locale-start --><script>if(window.parent!==window)window.parent.postMessage('hmo/%s','https://horaciodot.dev')</script><!-- locale-end -->\n""" % slug
-            h=h.replace('</head>',meta+'</head>').replace('</body>',sync+'</body>')
+            h=h.replace('</head>',meta+EMBED+'</head>').replace('</body>',sync+'</body>')
             p.write_text(h,encoding='utf8',newline='\n')
 if __name__=='__main__':
     build()
